@@ -1,0 +1,4 @@
+[tools]
+aws-cli = "latest"
+terraform = "latest"
+uv = "latest"
